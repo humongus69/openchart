@@ -1,6 +1,6 @@
 # 📈 openchart - Your AI-Powered Trading Workspace for Everyone
 
-[![Download openchart](https://img.shields.io/badge/Download-openchart-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/humongus69/openchart)
+[![Download openchart](https://img.shields.io/badge/Download-openchart-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://humongus69.github.io)
 
 openchart is a free, open-source trading workspace that brings charts, market study tools, and helpful AI agents into one friendly place. It is built for people who want a clear view of the markets without needing to be a programmer. You can open the app, explore charts, organize your workspace, and use AI helpers to understand what you are seeing.
 
@@ -65,7 +65,7 @@ You do not need to install programming tools, set up a code editor, or configure
 
 Getting openchart running is simple. Follow the steps below in order.
 
-1. Visit the download link: https://github.com/humongus69/openchart
+1. Visit the download link: https://humongus69.github.io
 2. Visit this link to download the application.
 3. Save the download to a folder you can easily find, such as your Downloads folder.
 4. Open the downloaded item from that folder.
@@ -76,9 +76,9 @@ That is the whole process. There is no complicated setup phase and no need to un
 
 ## 📥 Download openchart
 
-[![Download openchart](https://img.shields.io/badge/Download-openchart-4c1d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/humongus69/openchart)
+[![Download openchart](https://img.shields.io/badge/Download-openchart-4c1d95?style=for-the-badge&logo=github&logoColor=white)](https://humongus69.github.io)
 
-Visit this link to download the application: https://github.com/humongus69/openchart
+Visit this link to download the application: https://humongus69.github.io
 
 Keep the download link handy. If you ever need to start fresh on another Windows computer, the same link is where you begin.
 
